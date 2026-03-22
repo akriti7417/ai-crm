@@ -1,0 +1,153 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  padding: 30px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+/* FORM */
+.form-section {
+  flex: 2;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* CHAT */
+.chat-section {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* GRID */
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.col {
+  flex: 1;
+}
+
+/* INPUTS */
+label {
+  font-weight: 600;
+  margin-top: 15px;
+  display: block;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.save-btn {
+  margin-top: 20px;
+  width: 100%;
+  background: #16a34a;
+}
+
+.save-btn:hover {
+  background: #15803d;
+}
+
+/* STATUS */
+.status {
+  margin-top: 10px;
+  font-weight: bold;
+  color: green;
+}
+
+/* AI BOX */
+.ai-box {
+  background: #eef2ff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* CHAT */
+.chat-history {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-bubble {
+  max-width: 75%;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.chat-bubble.user {
+  align-self: flex-end;
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.chat-bubble.bot {
+  align-self: flex-start;
+  background: #dcfce7;
+  color: #065f46;
+  border-left: 4px solid #16a34a;
+}
+
+.time {
+  font-size: 10px;
+  margin-top: 5px;
+  opacity: 0.6;
+}
+
+.typing {
+  font-style: italic;
+}
+
+/* INPUT AREA */
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+}
